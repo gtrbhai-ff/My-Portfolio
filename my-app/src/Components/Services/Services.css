@@ -1,0 +1,253 @@
+/* .servics-title h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 50px;
+    font-weight: 500;
+    background: linear-gradient(270deg, #DF8908 10%, #8415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.services {
+    margin: 0px 150px;
+}
+
+.services-sec {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 50px;
+
+}
+
+.service {
+    width: 500px;
+    height: 210px;
+    background-color: rgb(37, 33, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 10px;
+    gap: 15px;
+    transition: 0.5s;
+}
+
+.service:hover {
+    background-color: rgb(31, 26, 26);
+    transform: scale(1.05);
+}
+
+.service h2 {
+    text-align: center;
+    background: linear-gradient(270deg, #DF8908 10%, #0385ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.service p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+
+}
+
+.service .techstack {
+    color: rgb(167, 164, 164);
+    text-align: center;
+}
+
+.service img {
+    width: 20px;
+    cursor: pointer;
+} */
+
+/* ------------------------RESPONSIVE-------------------------------------------------- */
+
+/* @media (max-width : 768px) {
+    .services{
+        margin: 100px 100px;
+    }
+    .services-sec {
+        display: grid;
+        grid-template-columns: auto auto;
+        align-items: center;
+    }
+    .service {
+        width: 250px;
+        height: 300px;
+        background-color: rgb(37, 33, 33);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 25px;
+        border-radius: 10px;
+        gap: 15px;
+        transition: 0.5s;
+    }
+    .service h2{
+        font-size: 16px;
+        text-align: center;
+    }
+    .service p{
+        font-size: 13px;
+    }
+    .service .techstack {
+        font-size: 14px;
+    }
+    .service img{
+        width: 15px;
+    }
+    .servics-title h1{
+        margin-bottom: 80px;
+    }
+} */
+
+/* chat gpt */
+
+.servics-title h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 50px;
+    font-weight: 500;
+    background: linear-gradient(270deg, #DF8908 10%, #8415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.services {
+    margin: 0px 150px;
+}
+
+.services-sec {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 50px;
+}
+
+.service {
+    width: 500px;
+    height: 210px;
+    background-color: rgb(37, 33, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 10px;
+    gap: 15px;
+    transition: 0.5s;
+}
+
+.service:hover {
+    background-color: rgb(31, 26, 26);
+    transform: scale(1.05);
+}
+
+.service h2 {
+    text-align: center;
+    background: linear-gradient(270deg, #DF8908 10%, #0385ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.service p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+.service .techstack {
+    color: rgb(167, 164, 164);
+    text-align: center;
+}
+
+.service img {
+    width: 20px;
+    cursor: pointer;
+}
+
+/* ------------------------ TABLET ------------------------ */
+@media (max-width: 768px) {
+    .services {
+        margin: 50px 40px;
+    }
+
+    .services-sec {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .service {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .service h2 {
+        font-size: 18px;
+    }
+
+    .service p {
+        font-size: 14px;
+    }
+
+    .service .techstack {
+        font-size: 13px;
+    }
+
+    .service img {
+        width: 16px;
+    }
+
+    .servics-title h1 {
+        font-size: 36px;
+        margin-bottom: 60px;
+    }
+}
+
+/* ------------------------ MOBILE ------------------------ */
+@media (max-width: 480px) {
+    .services {
+        margin: 40px 20px;
+    }
+
+    .servics-title h1 {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+    .service h2 {
+        font-size: 16px;
+    }
+
+    .service p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+
+    .service .techstack {
+        font-size: 12px;
+    }
+
+    .service img {
+        width: 14px;
+    }
+}
+
+
+/* MAX-WIDTH : 1024px */
+
+@media (max-width : 1024px) {
+    .services-sec{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

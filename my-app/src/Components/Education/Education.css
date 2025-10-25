@@ -1,0 +1,225 @@
+/* .education {
+    margin: 80px 150px;
+}
+
+.education h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 50px;
+    font-weight: 500;
+    background: linear-gradient(270deg, #DF8908 10%, #8415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.edu-sec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.details {
+    width: 400px;
+    height: 200px;
+    background-color: rgb(37, 33, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.details:hover {
+    background-color: rgb(31, 26, 26);
+    transform: scale(1.05);
+}
+
+.details h2 {
+    text-align: center;
+    background: linear-gradient(270deg, #DF8908 10%, #0385ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.details p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+.details h4 {
+    color: rgb(167, 164, 164);
+    font-size: 16px;
+}
+
+.details h3 {
+    color: rgb(204, 200, 200);
+    font-size: 18px;
+} */
+
+
+/* -------------------------RESPONSIVE----------------------------------------------- */
+
+/* @media (max-width : 768px) {
+    .edu-sec .details {
+        min-width: 180px;
+        height: 250px;
+        padding: 20px;
+    }
+    .details h2 {
+        font-size: 16px;
+    }
+    .details p {
+        font-size: 13px;
+    }
+    .details h4{
+        font-size: 14px;
+    }
+    .details h3{
+        font-size: 15px;
+    }
+} */
+
+
+/* chat gpt */
+
+.education {
+    margin: 80px 150px;
+}
+
+.education h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 50px;
+    font-weight: 500;
+    background: linear-gradient(270deg, #DF8908 10%, #8415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.edu-sec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.details {
+    width: 400px;
+    height: 200px;
+    background-color: rgb(37, 33, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 10px;
+    transition: 0.5s;
+    padding: 20px;
+}
+
+.details:hover {
+    background-color: rgb(31, 26, 26);
+    transform: scale(1.05);
+}
+
+.details h2 {
+    text-align: center;
+    background: linear-gradient(270deg, #DF8908 10%, #0385ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.details p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+.details h4 {
+    color: rgb(167, 164, 164);
+    font-size: 16px;
+}
+
+.details h3 {
+    color: rgb(204, 200, 200);
+    font-size: 18px;
+}
+
+
+/* --------------------- TABLET --------------------- */
+@media (max-width: 768px) {
+    .education {
+        margin: 50px 40px;
+    }
+
+    .edu-sec {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .details {
+        width: 100%;
+        height: auto;
+        padding: 25px;
+    }
+
+    .education h1 {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+
+    .details h2 {
+        font-size: 18px;
+    }
+
+    .details p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .details h4 {
+        font-size: 14px;
+    }
+
+    .details h3 {
+        font-size: 16px;
+    }
+}
+
+/* --------------------- MOBILE --------------------- */
+@media (max-width: 480px) {
+    .education {
+        margin: 40px 20px;
+    }
+
+    .education h1 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .details h2 {
+        font-size: 16px;
+    }
+
+    .details p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .details h4 {
+        font-size: 13px;
+    }
+
+    .details h3 {
+        font-size: 14px;
+    }
+}
